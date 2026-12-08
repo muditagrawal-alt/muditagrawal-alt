@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <picture>
@@ -34,10 +35,10 @@ Final-year B.Tech student specialising in AI/ML at IILM University, Greater Noid
 
 ### 🧩 Built with
 
-**ML + vision**  
+**ML + vision**  
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/OpenVINO-00C7FD?style=flat-square&amp;logo=intel&amp;logoColor=white" alt="OpenVINO" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=111111" alt="Hugging Face" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
 
-**Product + research**  
+**Product + research**  
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=111111" alt="React" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&amp;logo=c&amp;logoColor=111111" alt="C" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
 
 ### 🛰️ Where I’ve worked
@@ -90,8 +91,10 @@ Final-year B.Tech student specialising in AI/ML at IILM University, Greater Noid
 ## 📈 GitHub activity
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=muditagrawal-alt&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muditagrawal-alt&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages" />
+  <a href="https://github.com/muditagrawal-alt?tab=followers"><img src="https://img.shields.io/github/followers/muditagrawal-alt?style=for-the-badge&amp;label=FOLLOWERS&amp;logo=github&amp;color=181717" alt="GitHub followers" /></a>
+  <a href="https://github.com/muditagrawal-alt?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-FF9A5A?style=for-the-badge&amp;logo=github&amp;logoColor=111111" alt="Explore projects" /></a>
+  <br />
+  <a href="https://github.com/muditagrawal-alt">View contribution graph and recent activity →</a>
   <br />
   <img src="https://komarev.com/ghpvc/?username=muditagrawal-alt&amp;color=ff9a5a&amp;style=flat-square&amp;label=PROFILE%20VIEWS" alt="Profile views" />
 </div>
