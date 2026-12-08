@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="./profile_banner.gif" alt="Mudit Agrawal" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile_banner_still.jpg" />
+  <img src="./profile_banner.gif" alt="Mudit Agrawal" />
+</picture>
 
 </div>
 
