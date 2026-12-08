@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile_banner.jpeg" alt="Mudit Agrawal" />
+<img src="./profile_banner.gif" alt="Mudit Agrawal" />
 
 </div>
 
