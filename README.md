@@ -1,75 +1,28 @@
-<div align="center">
-<img src="./profile_banner.gif" alt="Mudit Agrawal" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=muditagrawal-alt"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=muditagrawal-alt&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=muditagrawal-alt&mode=dark&v=2026-11-11" width="100%" alt="Mudit Agrawal's repositories as a metro map, one line per language" />
+</picture></a>
 
-</div>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<div align="center">
-<a href="https://www.linkedin.com/in/muditagrawal0309/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://muditagrawal-alt.github.io/MacOS_Portfolio/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://huggingface.co/muditagrawal03" target="_blank">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-</a>
-<a href="mailto:muditagrawal03@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=muditagrawal-alt&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=muditagrawal-alt&mode=dark&v=2026-11-11" width="100%" alt="About Mudit Agrawal: I'm a Senior at IILM University pursuing B.Tech in CSE and specialising in AI/ML. My preferred field of domains are ML and CV" />
+</picture>
 
-</div>
+<a href="https://github.com/muditagrawal-alt/OmniDoc"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=muditagrawal-alt&i=0&r=OmniDoc&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=muditagrawal-alt&i=0&r=OmniDoc&mode=dark&v=2026-11-11" width="49%" alt="OmniDoc: Document intelligence with answers you can verify: ask PDFs, scans, contracts and spreadsheets; every claim cites its page and every sentence is checked. Multi-agent RAG, knowledge graph, OCR, 10+ languages. Free to run." /></picture></a> <a href="https://github.com/muditagrawal-alt/Deepfake-and-Fake-News-Detector"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=muditagrawal-alt&i=1&r=Deepfake-and-Fake-News-Detector&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=muditagrawal-alt&i=1&r=Deepfake-and-Fake-News-Detector&mode=dark&v=2026-11-11" width="49%" alt="Deepfake-and-Fake-News-Detector: Checks whether a news link, image or short video is what it claims to be. Local forensics plus an LLM fact-check, with the claims and sources shown." /></picture></a>
+<a href="https://github.com/muditagrawal-alt/Multiva.Ai"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=muditagrawal-alt&i=2&r=Multiva.Ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=muditagrawal-alt&i=2&r=Multiva.Ai&mode=dark&v=2026-11-11" width="49%" alt="Multiva.Ai: Offline video dubbing for Indian languages. Keeps the speaker's own voice and re-syncs their lips: faster-whisper, NLLB-200, IndicF5 and Wav2Lip in a desktop studio. Nothing leaves the machine." /></picture></a> <a href="https://github.com/muditagrawal-alt/Monocular_RGB_Sparse_Point_Cloud_SLAM"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=muditagrawal-alt&i=3&r=Monocular_RGB_Sparse_Point_Cloud_SLAM&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=muditagrawal-alt&i=3&r=Monocular_RGB_Sparse_Point_Cloud_SLAM&mode=dark&v=2026-11-11" width="49%" alt="Monocular_RGB_Sparse_Point_Cloud_SLAM: Camera trajectory and a sparse 3D point cloud from a single-lens RGB video. Classical multi-view geometry, no neural network, no GPU: a 10 second clip reconstructs in under 7 seconds on CPU." /></picture></a>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=muditagrawal-alt&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=muditagrawal-alt&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, TypeScript, JavaScript, Jupyter Notebook, CSS, HTML" />
+</picture>
 
-## About Me
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=muditagrawal-alt&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=muditagrawal-alt&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-I'm a final-year B.Tech student specialising in AI/ML at IILM University, Greater Noida. I build things at the intersection of retrieval, LLMs, and computer vision, mostly RAG pipelines, document intelligence, and real-time detection systems.
+<a href="https://github.com/muditagrawal-alt">GitHub</a> · <a href="https://www.linkedin.com/in/mudit-agrawal-167610318">Website</a>
 
-Recent internships:
-
-- **AI/ML Intern @ Carnot Research Pvt. Ltd.** (IITD-incubated) — built a production RAG + ETL platform for NITI Aayog's NDAP portal, integrated a 9,000+ line email/scheduling agent, and benchmarked 3 on-premise RAG architectures on Intel hardware
-- **Zee5 Tech & Innovation Centre** — AI/ML work including YOLOv8 video pipelines and OmniDoc
-- **WESEE (Indian Navy defence R&D directorate)** — LLM and RAG pipeline validation
-
-Currently exploring distributed ML training, semi-supervised learning, and hardware-aware ML.
-
-## Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenVINO](https://img.shields.io/badge/OpenVINO-00C7FD?style=for-the-badge&logo=intel&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
-</div>
-
-## Featured Projects
-
-| Project | Description |
-|---|---|
-| [**Multiva.AI**](https://github.com/muditagrawal-alt) | Multilingual video dubbing platform that translates and re-voices video while preserving the speaker's own voice — Whisper transcription, NLLB-200 translation, XTTS v2 voice cloning; built with team ALCHEMISTS, 2nd place at a GGSIPU hackathon |
-| [**VLM Business Card Lead Extraction**](https://github.com/muditagrawal-alt/VLM_Business_Card_Lead_Extraction) | Turns photos of business cards into structured CRM-ready leads using a self-hosted Qwen3-VL vision-language model with grammar-constrained JSON output; FastAPI + PostgreSQL backend, React/TypeScript frontend, deployed on Azure — 96.8% field accuracy on real cards |
-| [**Monocular RGB Sparse Point-Cloud SLAM**](https://github.com/muditagrawal-alt/Monocular_RGB_Sparse_Point_Cloud_SLAM) | Reconstructs 3D camera trajectories and sparse point clouds from plain video using classical multi-view geometry (Lucas-Kanade optical flow, PnP-RANSAC, bundle adjustment) — no neural nets or GPU required, runs faster than real time on CPU |
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=muditagrawal-alt&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muditagrawal-alt&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=muditagrawal-alt&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=muditagrawal-alt&style=flat-square&color=2EA3F2&label=Profile+views" alt="profile views" />
-
-</div>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=muditagrawal-alt">GitSkins</a></sub>
